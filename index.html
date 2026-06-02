@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>Care Connect – Emergency Health Care Support</title>
+    <meta name="description" content="Care Connect is a modern emergency healthcare support platform providing 24/7 medical response, instant ambulance booking, live doctor consultation, and SOS critical alerts.">
+    <meta name="keywords" content="emergency healthcare, ambulance booking, doctor consultation, SOS alert, care connect, hospital support">
+    <meta name="author" content="Care Connect Startup">
+    
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN for Modern Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#home" class="logo" id="logoLink">
+                <div class="logo-icon-wrapper">
+                    <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                </div>
+                <span class="logo-text">Care<span class="highlight">Connect</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" data-view="home" id="navHome">Home</a>
+                <a href="#about" class="nav-link" data-view="about" id="navAbout">About</a>
+                <a href="#services" class="nav-link" data-view="services" id="navServices">Services</a>
+                <a href="#emergency" class="nav-link emergency-nav" data-view="emergency" id="navEmergency">Emergency Help</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Light/Dark Mode" title="Toggle theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <a href="#emergency" class="sos-quick-btn" id="sosQuickBtn">
+                    <span class="pulse-ring"></span>
+                    <i class="fa-solid fa-kit-medical"></i> SOS URGENT
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars menu-icon"></i>
+                    <i class="fa-solid fa-xmark close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content App Views -->
+    <main class="app-main">
+        
+        <!-- ================= HOME PAGE ================= -->
+        <section id="homeView" class="page-view active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="container hero-container">
+                    <div class="hero-text-content">
+                        <div class="badge">
+                            <i class="fa-solid fa-shield-halved"></i> 24/7 Emergency Response System
+                        </div>
+                        <h1 class="hero-title">Every Second Counts. <br><span class="gradient-text">We Connect You To Care.</span></h1>
+                        <p class="hero-description">
+                            Care Connect is a next-generation healthcare platform that integrates real-time ambulance tracking, immediate medical dispatch, and live specialist consultations to save lives when it matters most.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#emergency" class="btn btn-danger btn-lg pulse-danger" id="heroSosBtn">
+                                <i class="fa-solid fa-triangle-exclamation"></i> Emergency SOS Help
+                            </a>
+                            <a href="#services" class="btn btn-secondary btn-lg" id="heroServicesBtn">
+                                Our Services <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i> <span>Instant Dispatch</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i> <span>Live GPS Tracking</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i> <span>Certified Medics</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image-content">
+                        <div class="glass-artwork-card">
+                            <img src="hero_emergency.png" alt="Emergency Medical Illustration" class="hero-illustration">
+                            <!-- Overlay Glass Cards for UI Premium feel -->
+                            <div class="glass-tag tag-top-left">
+                                <i class="fa-solid fa-truck-medical icon-blue"></i>
+                                <div>
+                                    <p class="tag-title">Ambulance Status</p>
+                                    <p class="tag-desc">En Route - 4.2 mins away</p>
+                                </div>
+                            </div>
+                            <div class="glass-tag tag-bottom-right">
+                                <i class="fa-solid fa-heart-circle-bolt icon-red"></i>
+                                <div>
+                                    <p class="tag-title">SOS Response Team</p>
+                                    <p class="tag-desc">Active & Ready 24/7</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section container">
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon-wrapper blue-grad">
+                            <i class="fa-solid fa-stopwatch"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="8">0</h3>
+                            <span class="stat-suffix">Mins</span>
+                            <p class="stat-label">Avg. Response Time</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon-wrapper red-grad">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="142">0</h3>
+                            <span class="stat-suffix">+</span>
+                            <p class="stat-label">Active Ambulances</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon-wrapper green-grad">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="15000">0</h3>
+                            <span class="stat-suffix">+</span>
+                            <p class="stat-label">Lives Saved & Assisted</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon-wrapper purple-grad">
+                            <i class="fa-solid fa-hospital-user"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 class="stat-number" data-target="350">0</h3>
+                            <span class="stat-suffix">+</span>
+                            <p class="stat-label">Hospital Partners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Access Section -->
+            <div class="quick-access-section container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Immediate Assistance</span>
+                    <h2 class="section-title">Quick Access Services</h2>
+                    <p class="section-desc">Instantly tap into our emergency pipeline. Pick the service you need right now.</p>
+                </div>
+                <div class="quick-grid">
+                    <div class="quick-card glass-card bg-light-blue-glass">
+                        <div class="quick-card-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                        <h3>Book Ambulance</h3>
+                        <p>Get a GPS-tracked ICU ambulance dispatched to your coordinates instantly.</p>
+                        <a href="#services" class="quick-card-link text-blue">Book Ambulance <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="quick-card glass-card bg-light-red-glass">
+                        <div class="quick-card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                        <h3>Consult a Doctor</h3>
+                        <p>Connect with a certified emergency physician over video call in less than 2 minutes.</p>
+                        <a href="#services" class="quick-card-link text-red">Consult Doctor <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="quick-card glass-card bg-orange-glass">
+                        <div class="quick-card-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+                        <h3>Raise SOS Alert</h3>
+                        <p>Critical situation? Trigger a system-wide distress signal to dispatch help to your location.</p>
+                        <a href="#emergency" class="quick-card-link text-orange">Trigger SOS <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="testimonials-section">
+                <div class="container">
+                    <div class="section-header center">
+                        <span class="section-subtitle">Real Stories</span>
+                        <h2 class="section-title">Lives Reconnected</h2>
+                        <p class="section-desc">Hear from patients and families who experienced the Care Connect difference in critical moments.</p>
+                    </div>
+                    <div class="testimonials-slider-wrapper">
+                        <div class="testimonials-container" id="testimonialsContainer">
+                            <div class="testimonial-card glass-card active">
+                                <div class="testimonial-rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"During my father's sudden chest pain, Care Connect was a godsend. The ambulance arrived in under 7 minutes, and the doctor was on video call guiding us on CPR. Exceptional!"</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Sarah Jenkins</h4>
+                                        <span class="author-title">Daughter of Patient</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card glass-card">
+                                <div class="testimonial-rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"I was involved in a highway accident. I pressed the SOS button on the Care Connect site. It automatically fetched my GPS coordinates and sent help immediately. Saved my life!"</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">David K.</h4>
+                                        <span class="author-title">Software Engineer</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card glass-card">
+                                <div class="testimonial-rating">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"The 24/7 medical advice is fast and professional. We had an emergency with our infant at 2 AM, and got immediate guidance on how to stabilize her before going to the clinic."</p>
+                                <div class="testimonial-author">
+                                    <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Emily & James R.</h4>
+                                        <span class="author-title">Parents</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section container">
+                <div class="section-header center">
+                    <span class="section-subtitle">Have Questions?</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-desc">Everything you need to know about Care Connect response processes and platform usage.</p>
+                </div>
+                <div class="faq-accordion">
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>How fast does the Care Connect ambulance arrive?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Our average emergency dispatch and arrival time is 8 minutes inside metropolitan zones. This is achieved through our smart routing algorithm and strategic partnership with local hospital networks.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>How does the live GPS tracking and location sharing work?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>When you click "Detect Location" on our SOS form, we securely request browser-based HTML5 geolocation access. These precise coordinates are sent immediately to our dispatch console so our responders know exactly where to find you.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Is the virtual doctor consultation active 24/7?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we have a roster of emergency physicians and general practitioners who are on active duty 24/7, 365 days a year, specifically to handle urgent triage cases and pre-hospital consultations.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card">
+                        <button class="faq-question">
+                            <span>Are there charges for triggering the SOS Button?</span>
+                            <i class="fa-solid fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Triggering the web alert and requesting online consultation is free of charge during initial triage. Standard ambulance fees or specific advanced medical procedures will apply based on the partner hospital provider, but we prioritize care over billing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT PAGE ================= -->
+        <section id="aboutView" class="page-view">
+            <div class="container about-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h1 class="section-title">Reimagining Emergency Health Response</h1>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-panel">
+                        <h2>Connecting technology to saved lives.</h2>
+                        <p>Care Connect was founded with one goal: to eliminate response delays in critical health events. Traditional medical systems operate in siloes, leading to delayed communication, incorrect ambulance routing, and wasted precious minutes.</p>
+                        <p>We built a smart web-to-mobile dispatch matrix that bridges patients, ambulance crews, and hospital staff. Our platform ensures that medical guidance starts the moment an emergency is reported, not just when the ambulance arrives.</p>
+                        <div class="about-highlights">
+                            <div class="highlight-box glass-card">
+                                <h3><i class="fa-solid fa-circle-nodes icon-blue"></i> Smart Dispatch</h3>
+                                <p>Automated matching of the nearest emergency vehicle based on incident severity.</p>
+                            </div>
+                            <div class="highlight-box glass-card">
+                                <h3><i class="fa-solid fa-shield-virus icon-red"></i> Verified Doctors</h3>
+                                <p>Every virtual responder is fully licensed and trained in critical trauma triage.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-vision-panel">
+                        <div class="vision-card glass-card border-blue">
+                            <div class="vision-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <h3>Our Mission</h3>
+                            <p>To deliver rapid, reliable, and accessible emergency healthcare to anyone, anywhere, within minutes. We integrate state-of-the-art telemetry and tracking to minimize human friction in life-and-death situations.</p>
+                        </div>
+                        <div class="vision-card glass-card border-red">
+                            <div class="vision-icon"><i class="fa-solid fa-eye"></i></div>
+                            <h3>Our Vision</h3>
+                            <p>To build a global network where no medical emergency goes unanswered, creating a world where every citizen is less than 10 minutes away from professional medical assistance and guidance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Importance of Emergency Healthcare -->
+                <div class="importance-section">
+                    <h2 class="sub-section-title center">Why Immediate Emergency Healthcare Matters</h2>
+                    <div class="importance-grid">
+                        <div class="imp-card glass-card">
+                            <div class="imp-num">01</div>
+                            <h4>The Golden Hour</h4>
+                            <p>The first 60 minutes after a trauma or cardiac event are the most critical. Immediate medical intervention during this hour increases survival rates by over 50%.</p>
+                        </div>
+                        <div class="imp-card glass-card">
+                            <div class="imp-num">02</div>
+                            <h4>Pre-Hospital Care</h4>
+                            <p>Ambulances are not just transport vehicles; they are mobile emergency rooms. Certified medics stabilize patients before they reach hospital walls, preventing irreversible damage.</p>
+                        </div>
+                        <div class="imp-card glass-card">
+                            <div class="imp-num">03</div>
+                            <h4>Preventing System Congestion</h4>
+                            <p>Early virtual consultation routes non-critical patients to standard clinics, keeping hospital emergency rooms free for life-threatening cases.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Counters Section -->
+                <div class="counters-banner glass-card">
+                    <div class="counter-item">
+                        <h3 class="counter-number" data-target="99">0</h3>
+                        <span class="counter-suffix">%</span>
+                        <p class="counter-label">Dispatch Accuracy</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-number" data-target="500">0</h3>
+                        <span class="counter-suffix">+</span>
+                        <p class="counter-label">Trained Medics</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-number" data-target="24">0</h3>
+                        <span class="counter-suffix">/7</span>
+                        <p class="counter-label">Continuous Coverage</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-number" data-target="12">0</h3>
+                        <span class="counter-suffix">k</span>
+                        <p class="counter-label">App Downloads</p>
+                    </div>
+                </div>
+
+                <!-- Team Section -->
+                <div class="team-section">
+                    <h2 class="sub-section-title center">Our Emergency Leadership Team</h2>
+                    <p class="team-desc center">Care Connect is led by world-class healthcare administrators, experienced trauma surgeons, and veteran software architects.</p>
+                    
+                    <div class="team-grid">
+                        <div class="team-card glass-card">
+                            <div class="team-avatar-wrapper">
+                                <i class="fa-solid fa-user-tie team-fallback-icon"></i>
+                            </div>
+                            <h3>Dr. Elizabeth Vance</h3>
+                            <span class="team-role">Chief Medical Officer</span>
+                            <p>Former Head of Emergency Medicine at Boston General, with 20+ years in trauma care.</p>
+                            <div class="team-socials">
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-card glass-card">
+                            <div class="team-avatar-wrapper">
+                                <i class="fa-solid fa-user-gear team-fallback-icon"></i>
+                            </div>
+                            <h3>Marcus Reynolds</h3>
+                            <span class="team-role">Head of Product & Dispatch Tech</span>
+                            <p>Ex-Tech Lead at a top ride-sharing firm, specialising in real-time geospatial routing.</p>
+                            <div class="team-socials">
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="#"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-card glass-card">
+                            <div class="team-avatar-wrapper">
+                                <i class="fa-solid fa-user-doctor team-fallback-icon"></i>
+                            </div>
+                            <h3>Dr. Samir Patel</h3>
+                            <span class="team-role">Director of Ambulance Operations</span>
+                            <p>Emergency response strategist who streamlined EMS systems across multiple cities.</p>
+                            <div class="team-socials">
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SERVICES PAGE ================= -->
+        <section id="servicesView" class="page-view">
+            <div class="container services-container">
+                <div class="section-header center">
+                    <span class="section-subtitle">What We Do</span>
+                    <h1 class="section-title">24/7 Smart Emergency Support Services</h1>
+                    <p class="section-desc">Care Connect offers comprehensive, lightning-fast digital and dispatch health services to keep you safe.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-blue">
+                            <i class="fa-solid fa-truck-medical"></i>
+                        </div>
+                        <h3>Ambulance Booking</h3>
+                        <p>Book advanced life support (ALS) and basic life support (BLS) ambulances with automated GPS dispatch and tracking.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="Ambulance Booking">
+                            Book Now <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-red">
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+                        <h3>Doctor Consultation</h3>
+                        <p>Instantly video-call or text board-certified emergency doctors for diagnostics, triage, and urgent care guidance.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="Doctor Consultation">
+                            Connect Now <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-orange">
+                            <i class="fa-solid fa-kit-medical"></i>
+                        </div>
+                        <h3>Emergency Services</h3>
+                        <p>Fast-tracked trauma response, poison control support, pediatric care, and multi-hazard response teams.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="Emergency Services">
+                            Request EMS <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-purple">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <h3>24/7 Health Support</h3>
+                        <p>Our call center is always awake. Talk to live health operators anytime for support, referral, and medical reassurance.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="24/7 Health Support">
+                            Call Center <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-green">
+                            <i class="fa-solid fa-laptop-medical"></i>
+                        </div>
+                        <h3>Online Medical Guidance</h3>
+                        <p>Access structured pre-hospital procedures, digital first-aid guides, pill identifiers, and interactive symptom checkers.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="Online Medical Guidance">
+                            Access Guides <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card glass-card hover-glow">
+                        <div class="service-icon-box bg-teal">
+                            <i class="fa-solid fa-hospital"></i>
+                        </div>
+                        <h3>Nearby Hospital Support</h3>
+                        <p>Locate network hospitals, view real-time ER bed availability, ICU occupancy, and register patient details prior to arrival.</p>
+                        <button class="btn btn-primary service-action-btn" data-service="Nearby Hospital Support">
+                            Find ER <i class="fa-solid fa-angle-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= EMERGENCY HELP PAGE ================= -->
+        <section id="emergencyView" class="page-view">
+            <div class="container emergency-container">
+                <div class="emergency-dashboard glass-card">
+                    <div class="emergency-warning-banner">
+                        <div class="warning-flasher">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div>
+                            <h2>CRITICAL SYSTEM GATEWAY</h2>
+                            <p>Submit this form only in real emergencies. System coordinates will be logged for ambulance dispatch.</p>
+                        </div>
+                    </div>
+
+                    <div class="emergency-form-layout">
+                        <!-- Left Side: SOS Button and Status Console -->
+                        <div class="emergency-left-panel">
+                            <div class="sos-action-wrapper">
+                                <button type="button" class="sos-huge-btn" id="sosHugeBtn">
+                                    <span class="ripple ripple-1"></span>
+                                    <span class="ripple ripple-2"></span>
+                                    <span class="ripple ripple-3"></span>
+                                    <span class="sos-inner-circle">
+                                        <i class="fa-solid fa-bell-exclamation sos-bell-icon"></i>
+                                        <span class="sos-text">SOS</span>
+                                        <span class="sos-subtext">Tap to Dispatch</span>
+                                    </span>
+                                </button>
+                            </div>
+                            
+                            <div class="emergency-status-console glass-card">
+                                <h3><i class="fa-solid fa-chart-line"></i> Connection Status</h3>
+                                <div class="console-log" id="consoleLog">
+                                    <div class="console-line text-green"><span class="time">[16:35:03]</span> SECURE MEDICAL TUNNEL INITIALIZED...</div>
+                                    <div class="console-line"><span class="time">[16:35:04]</span> WAITING FOR GEOLOCATION LATENCY CHECK...</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Emergency Dispatch Form -->
+                        <div class="emergency-right-panel">
+                            <form id="emergencyRequestForm" class="emergency-form" autocomplete="off">
+                                <div class="form-title-group">
+                                    <h3>SOS Emergency Dispatch Details</h3>
+                                    <p>Fill out basic coordinates for patient onboarding while the medic is en route.</p>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="patientName"><i class="fa-solid fa-user"></i> Patient Full Name</label>
+                                        <input type="text" id="patientName" placeholder="e.g. John Doe" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="patientPhone"><i class="fa-solid fa-phone"></i> Contact Mobile</label>
+                                        <input type="tel" id="patientPhone" placeholder="e.g. +1 555-0199" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="emergencyType"><i class="fa-solid fa-heart-pulse"></i> Select Emergency Category</label>
+                                    <div class="select-wrapper">
+                                        <select id="emergencyType" required>
+                                            <option value="" disabled selected>Select emergency condition...</option>
+                                            <option value="cardiac">Cardiac Arrest / Severe Chest Pain</option>
+                                            <option value="accident">Road Traffic Accident / Trauma</option>
+                                            <option value="breathing">Breathing Trouble / Asthma Attack</option>
+                                            <option value="unconscious">Unconsciousness / Stroke</option>
+                                            <option value="injury">Severe Bleeding / Open Wounds</option>
+                                            <option value="pregnancy">Pregnancy / Labor Complications</option>
+                                            <option value="other">Other Life-Threatening Crisis</option>
+                                        </select>
+                                        <i class="fa-solid fa-chevron-down select-arrow"></i>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="liveLocation"><i class="fa-solid fa-location-crosshairs"></i> Live Incident Coordinates</label>
+                                    <div class="location-input-group">
+                                        <input type="text" id="liveLocation" placeholder="Waiting for GPS verification..." readonly required>
+                                        <button type="button" class="btn btn-secondary" id="detectLocationBtn">
+                                            <i class="fa-solid fa-location-dot"></i> Detect Location
+                                        </button>
+                                    </div>
+                                    <small class="location-help-text">Click "Detect Location" to fetch browser GPS. Falls back to simulated coords if denied.</small>
+                                </div>
+
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="consentCheckbox" required>
+                                    <label for="consentCheckbox">I authorize Care Connect to record my location and dispatch emergency responders immediately.</label>
+                                </div>
+
+                                <button type="submit" class="btn btn-danger btn-block btn-lg" id="submitSosForm">
+                                    <i class="fa-solid fa-truck-fast"></i> TRIGGER SYSTEM ALERTS
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= DYNAMIC SERVICE BOOKING MODAL ================= -->
+    <div class="modal-overlay" id="serviceModal">
+        <div class="modal-card glass-card">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-header">
+                <i class="fa-solid fa-circle-check modal-icon-badge"></i>
+                <h3 id="modalServiceTitle">Request Service</h3>
+                <p>Fill out this form to connect with our care representatives immediately.</p>
+            </div>
+            <form class="modal-form" id="serviceRequestForm">
+                <div class="form-group">
+                    <label for="reqName">Your Name</label>
+                    <input type="text" id="reqName" required placeholder="e.g. Sarah Jenkins">
+                </div>
+                <div class="form-group">
+                    <label for="reqPhone">Phone Number</label>
+                    <input type="tel" id="reqPhone" required placeholder="e.g. +1 555-0199">
+                </div>
+                <div class="form-group">
+                    <label for="reqNotes">Additional Information (Optional)</label>
+                    <textarea id="reqNotes" rows="3" placeholder="Briefly describe the medical assistance you need..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Service Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= FULLSCREEN SOS SIREN EMERGENCY POPUP ================= -->
+    <div class="sos-fullscreen-overlay" id="sosOverlay">
+        <div class="siren-light-effect"></div>
+        <div class="sos-content-box glass-card">
+            <div class="siren-pulse-icon">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h2>SOS ALERT INITIATED</h2>
+            <div class="sos-status-badge">DISPATCHING EMERGENCY MEDICS</div>
+            
+            <div class="sos-countdown-container">
+                <div class="countdown-circle">
+                    <svg>
+                        <circle cx="60" cy="60" r="54"></circle>
+                        <circle cx="60" cy="60" r="54" id="countdownProgress"></circle>
+                    </svg>
+                    <span class="countdown-num" id="countdownNumber">5</span>
+                </div>
+                <p>Alerting nearest responder in <span class="sec-highlight">5 seconds</span>...</p>
+            </div>
+
+            <div class="emergency-data-brief">
+                <div class="brief-item">
+                    <span>Patient:</span>
+                    <strong id="briefPatient">John Doe</strong>
+                </div>
+                <div class="brief-item">
+                    <span>Emergency:</span>
+                    <strong id="briefCategory">Cardiac Arrest</strong>
+                </div>
+                <div class="brief-item">
+                    <span>Coordinates:</span>
+                    <strong id="briefCoords">37.7749° N, 122.4194° W</strong>
+                </div>
+            </div>
+
+            <button class="btn btn-secondary btn-outline-white btn-block" id="cancelSosAlert">
+                <i class="fa-solid fa-ban"></i> CANCEL DISPATCH (ABORT)
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= TOAST NOTIFICATION CONTAINER ================= -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="app-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-col">
+                <a href="#home" class="logo">
+                    <div class="logo-icon-wrapper">
+                        <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                    </div>
+                    <span class="logo-text">Care<span class="highlight">Connect</span></span>
+                </a>
+                <p class="footer-desc">Care Connect is a modern healthcare technology startup streamlining critical emergency response systems for faster assistance and saved lives.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Care Connect on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Care Connect on Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Care Connect on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Care Connect on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#emergency">Emergency SOS</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Emergency Helplines</h4>
+                <ul class="footer-contact-details">
+                    <li>
+                        <span class="label">Priority Helpline:</span>
+                        <a href="tel:18005559999" class="phone-link text-red"><i class="fa-solid fa-phone-volume"></i> 1-800-555-9999</a>
+                    </li>
+                    <li>
+                        <span class="label">Support Email:</span>
+                        <a href="mailto:emergency@careconnect.com"><i class="fa-solid fa-envelope"></i> emergency@careconnect.com</a>
+                    </li>
+                    <li>
+                        <span class="label">Headquarters:</span>
+                        <span><i class="fa-solid fa-location-dot"></i> 500 Medical Innovation Drive, Suite 100, San Francisco, CA</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Care Connect Inc. All rights reserved. Registered Emergency Ambulance Operator Network.</p>
+            <p class="disclaimer">Disclaimer: In cases of severe medical trauma where every second counts, dialing your local national emergency service number (like 911) directly is highly recommended.</p>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
